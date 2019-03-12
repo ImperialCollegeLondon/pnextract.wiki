@@ -20,18 +20,20 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 
 * I have added support for the .am -- Avizo native format -- for the two common `uncompressed  unsigned short` and RLE encoded `char` data types.  This is just to save time for those who use Avizo;  this will be included in the next version of the code, please let me know if you need it so that I speed this up.
 
-* .tif and .am files are part of the mhd format specification but VoxelImage and pnextract accept them.
-* .gz format is not automatically recognized in some versions of Paraview, you need to add the `CompressedData = True` keyword to force Paraview to accept it. This can be a cause of mistakes as you need to keep checking the consistency of this redundant keyword.
+* .tif and .am files are not part of the mhd format specification but VoxelImage and pnextract accept them.
+* .gz format is not automatically recognized in some versions of Paraview, you need to add the `CompressedData = True` keyword to force Paraview to accept it. This can be a cause of mistakes as you need to keep checking the consistency of this (here redundant) keyword.
 
 ### Voxel size unit:
-* VoxelImage and hence pnextract code tries to detect the unit based on the relative magnitude of the voxel size (um or m), so it will decide correctly in most cases about the unit of the data.    But you can override this behavior by adding a keyword in the .mhd file, Unit  = 1.  The voxel size should be given in meters if this keyword is set to 1.   If it is in um, you can add `Unit  = 1e-6`.  Either way,  you should visualize the final network and the image file using paraview and make sure the dimensions match each other. 
+* VoxelImage and hence pnextract code tries to detect the unit based on the relative magnitude of the voxel size (um or m), so it will decide correctly in most cases about the unit of the data.    But you can override this behavior by adding a keyword in the .mhd file: `Unit  = 1`.  The voxel size should be given in meters if this keyword is set to 1.   If it is in um, you can add `Unit  = 1e-6`.  Either way,  you should visualize the final network and the image file using paraview and make sure the dimensions match each other. 
 
-### Running the pnextract in Windows:
-* There is no GUI for pnextract, for now, you have to run the code using `cmd` and from inside `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
+* Note you see a mixture of keywords being used in the .mhd file. All those keywords which are separated by a `=` symbol from their data should be given before those which do not expect the `=` symbol. You can use `=` or `:` to separate keywords from their data for all keywords, but this restriction still applies on the order of keywords. This is because Fiji and Paraview do not accept pnextract specific keywords.
+
+### Running pnextract in Windows:
+* There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
 
     `PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd`
 
-Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextract is and the `IMAGE` with the name of your input .mhd file.
+Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextract is located and the `IMAGE` with the name of your input .mhd file.
 
 Thanks to:
     Jacob Bensinger, Hongyang Wang
