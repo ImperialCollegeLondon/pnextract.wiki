@@ -28,7 +28,7 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 
 * Note you see a mixture of keywords being used in the .mhd file. All those keywords which are separated by a `=` symbol from their data should be given before those which do not expect the `=` symbol. You can use `=` or `:` to separate keywords from their data for all keywords, but this restriction still applies on the order of keywords. This is because Fiji and Paraview do not accept pnextract specific keywords.
 
-### Running pnextract in Windows:
+### Running pnextract in Microsoft Windows:
 * There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
 
     `PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd`
