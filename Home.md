@@ -11,7 +11,7 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 * The visualization can be done after extracting the code using the pnflow code as well. 
 
 
-### Using tif ... as the `ElementDataFile`  in the mhd files:
+### Using tif ... as the `ElementDataFile`  in the mhd files
 
 * The problem with .tif files is that the resolution in them is not always correct, and the unit is not known, so it's better add the correct resolution in the .mhd file; this is because the standard has not been designed for scientific data exchange. Anyway, the pnextract code  will use the voxel size from the .mhd file and discard those in the .tif tags. 
 
@@ -22,13 +22,13 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 * .tif and .am files are not part of the mhd format specification but VoxelImage and pnextract accept them.
 * .gz format is not automatically recognized in some versions of Paraview, you need to add the `CompressedData = True` keyword to force Paraview to accept it. This can be a cause of mistakes as you need to keep checking the consistency of this (here redundant) keyword.
 
-### Voxel size unit:
+### Voxel size unit
 * VoxelImage and hence pnextract code tries to detect the unit based on the relative magnitude of the voxel size (um or m), so it will decide correctly in most cases about the unit of the data.    But you can override this behavior by adding a keyword in the .mhd file: `Unit  = 1`.  The voxel size should be given in meters if this keyword is set to 1.   If it is in um, you can add `Unit  = 1e-6`.  Either way,  you should visualize the final network and the image file using paraview and make sure the dimensions match each other. 
 
 * Note you see a mixture of keywords being used in the .mhd file. All those keywords which are separated by a `=` symbol from their data should be given before those which do not expect the `=` symbol. You can use `=` or `:` to separate keywords from their data for all keywords, but this restriction still applies on the order of keywords. This is because Fiji and Paraview do not accept pnextract specific keywords.
 
 ### Running pnextract in Microsoft Windows:
-* There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
+There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
 
     `PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd`
 
@@ -40,5 +40,5 @@ Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextra
 * When computing the network model statistics, use the volume-weighted approach see [here](https://doi.org/10.1103/PhysRevE.96.013312) as this approach effectively eliminates the small disconnected pores which have little impact on flow properties but can significantly skew the "arithmetic" network statistics.
 
 
-Thanks to:
+### Thanks to:
     Jacob Bensinger, Hongyang Wang, He Kui
