@@ -1,4 +1,4 @@
-Welcome to the pnextract wiki. This wiki serves as a draft but complement to the files in the doc folder, and a place for answering miscellaneous questions about pnextract.   Here I compile a list of questions and answers I had, usually through email, related to pnextract.  Hope it helps others. Many thanks to those who provided the feedback. I will mention a list of people who helped me in the end, but please be honest in reporting any concerns you might have. 
+Welcome to the pnextract wiki. This wiki serves as a draft but complement to the files in the doc folder, and a place for answering miscellaneous questions about pnextract.   Here I compile a list of questions and answers I had, usually through email, related to pnextract.  Hope it helps others. Many thanks to those who provided the feedback. I will mention a list of people who helped me in the end, but please report any concerns you might have. 
 
 
 
