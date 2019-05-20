@@ -28,11 +28,16 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 * Note you see a mixture of keywords being used in the .mhd file. All those keywords which are separated by a `=` symbol from their data should be given before those which do not expect the `=` symbol. You can use `=` or `:` to separate keywords from their data for all keywords, but this restriction still applies on the order of keywords. This is because Fiji and Paraview do not accept pnextract specific keywords.
 
 ### Running pnextract in Microsoft Windows:
-There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
+
+- There is no GUI for pnextract, for now, you have to run the code using Windows command prompt, called `cmd`.  
+- Double clicking on the executable is not the right way of running the code, as you will loose the outputs of the code in the message window which pops up.
+- you can open `cmd` in the folder where your image file is by **holding down Shift key as you right-click in the folder**, in Windows file explorer, see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut)
+
+Finally, in the cmd window, opened in the directory where your micro-CT IMAGE is, type the command:
 
     PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd
 
-Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextract is located and the `IMAGE` with the name of your input .mhd file.
+Of course, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextract is located and the `IMAGE` with the name of your input .mhd file.
 
 ### Network statistics
 * The network statistics can be generated using [pnflow](https://github.com/aliraeini/pnflow)/[poreflow](http://www.imperial.ac.uk/earth-science/research/research-groups/perm/research/pore-scale-modelling/software/two-phase-network-modelling-code/) codes.  You may notice that the network statistics can change by changing the network extraction parameters or using a different network extraction code; you can view them simply as different discretizations of the void space except that here the network with more elements is not necessarily  more accurate. Ideally you can do a careful sensitivity study and make sure that the physical properties (porosity, permeability and formation factors ...) are estimated correctly and that your choices for these parameters are optimum,  but it is usually safe to stick to the default network extraction parameters. 
