@@ -1,8 +1,8 @@
-Welcome to the pnextract wiki. This wiki serves as a draft but complement to the files in the doc folder, and a place for answering miscellaneous questions about pnextract.   Here I compile a list of questions and answers I exchanged by email related to pnextract; hope it helps others. Many thanks to those who provided the feedback: I will mention a list of people who helped me in the end, but please report any concerns you might have. 
+Welcome to the pnextract wiki. This wiki serves as a draft but complement to the files in the doc folder, and a place for answering miscellaneous questions about pnextract.   Here I compile a list of questions and answers I exchanged by email related to pnextract; hope it helps others. 
 
 
 
-## Always, visualize input and outputs for consistency check
+## Always visualize input and outputs for consistency check
 
 * Copy the Image.mhd file from the doc folder as a reference for preparing the pnextract input file
 * Make sure that either `Paraview` or `Fiji is ImageJ` can open the .mhd file correctly before running gnextract.
@@ -41,4 +41,6 @@ Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextra
 
 
 ### Thanks to:
-    Jacob Bensinger, Hongyang Wang, He Kui
+    Jacob Bensinger, Hongyang Wang, He Kui  for their feedbacks. 
+
+Please don't hesitate to contact me for any questions or comments at a.qaseminejad-raeini09@imperial.ac.uk
