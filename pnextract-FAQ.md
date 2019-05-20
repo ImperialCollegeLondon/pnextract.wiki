@@ -30,7 +30,7 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 ### Running pnextract in Microsoft Windows:
 There is no GUI for pnextract, for now, you have to run the code using `cmd` (see [here](https://superuser.com/questions/1276110/open-command-window-here-with-a-keyboard-shortcut), by typing the command:
 
-    `PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd`
+    PATH_TO_APPS_BIN/pnextract.exe IMAGE.mhd
 
 Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextract is located and the `IMAGE` with the name of your input .mhd file.
 
@@ -41,6 +41,6 @@ Well, you should replace `PATH_TO_APPS_BIN` with the directory where the pnextra
 
 
 ### Thanks to:
-    Jacob Bensinger, Hongyang Wang, He Kui  for their feedbacks. 
+Jacob Bensinger, Hongyang Wang, He Kui  for their feedbacks. 
 
 Please don't hesitate to contact me for any questions or comments at a.qaseminejad-raeini09@imperial.ac.uk
