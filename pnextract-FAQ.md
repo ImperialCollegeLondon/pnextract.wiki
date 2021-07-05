@@ -27,7 +27,7 @@ Welcome to the pnextract wiki. This wiki serves as a draft but complement to the
 
 * Note you see a mixture of keywords being used in the .mhd file. All those keywords which are separated by a `=` symbol from their data should be given before those which do not expect the `=` character. You can use `=` or `:` to separate keywords from their data for all keywords, but this restriction still applies on the order of keywords. This is because Fiji and Paraview do not accept pnextract specific keywords. Also note that the order of the libvoxel keywords/commands is important.
 
-### Running pnextract in Microsoft Windows:
+### Running pnextract on Microsoft Windows:
 
 - There is no GUI for pnextract, for now, you have to run the code using MS-Windows command prompt, called `PowerShell` or `cmd` in older versions of Windows.  
 - Double clicking on the executable is not the right way of running the code, as you will loose the outputs of the code in the message window which pops up.
