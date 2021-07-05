@@ -2,7 +2,10 @@
 Frequently asked questions:     
 https://github.com/aliraeini/pnextract/wiki/pnextract-FAQ
 
-Basics of micro-CT images formats supported by pnextract et al!:     
+Micro-CT images and formats supported by libvoxel, pnextract, etc:     
 https://github.com/aliraeini/pnextract/wiki/microCT-image-format---basics
+
+Working with command-line:     
+https://github.com/aliraeini/pnextract/wiki/Running-command-line-applications
 
 
